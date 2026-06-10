@@ -1,0 +1,24 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache and temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Streamlit config/secrets (if any)
+.streamlit/
+
+# Firebase Admin SDK Credentials / Secrets (CRITICAL)
+*firebase-adminsdk*.json
+secrets.json
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
